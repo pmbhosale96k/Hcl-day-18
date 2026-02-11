@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;reactive-product-service/src/main/resources/applicatin.yml&apos; to &apos;application.yml&apos;" description="Rename resource &apos;applicatin.yml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/resources/applicatin.yml" name="application.yml" stamp="1769327942283" updateReferences="true"/>
+</session>

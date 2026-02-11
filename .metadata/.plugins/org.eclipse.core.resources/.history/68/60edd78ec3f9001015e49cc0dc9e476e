@@ -1,0 +1,5 @@
+package com.example.reactive.repository;
+
+public class ProductRepository {
+
+}
